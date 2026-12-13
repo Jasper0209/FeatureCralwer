@@ -36,7 +36,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -53,7 +53,7 @@
           "candidate:c6d2f17a12aca504a23cafd0"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "5ff3db59352465e4c2e0eef39388fc2e51a26c93ca77a17db95c35daf61d6b59",
+        "decision_fingerprint": "135cfa04cce814db139d53a81fbefa74fca59ee0eaaa10202fdf27bbd57639ec",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:2455f5bc1da4eded80eab1b2",
         "independent_resolution_verified": false,
@@ -117,12 +117,12 @@
           "identity_occurrence:329efe555f05c05e2cd52471"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "a0e006d0e819a6008003919ac2de6ee7015c5d28789df4615b32b4d255847d8b",
+        "target_source_record_sha256": "f4e698dabba408984639f54e07d59ddd47ec51f203803924a988388e679a2c7f",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:2455f5bc1da4eded80eab1b2",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -133,7 +133,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "b419e153cc460abfd5b8327ca254b38e51e2dd089d36553e18c1db86e8e0703a"
+          "sha256": "559152cd94a82e2b2ef35107c0a7a338cba3cf98ec9009aaf87bb06129b53708"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -170,7 +170,7 @@
     "publication": {
       "feature_id": "canonical:557e07e0030c8ff8242701a4",
       "identity_unit_id": "identity_unit:2455f5bc1da4eded80eab1b2",
-      "integrity_decision_fingerprint": "5ff3db59352465e4c2e0eef39388fc2e51a26c93ca77a17db95c35daf61d6b59",
+      "integrity_decision_fingerprint": "135cfa04cce814db139d53a81fbefa74fca59ee0eaaa10202fdf27bbd57639ec",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -513,7 +513,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
         "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
         "page_id": "page:01c4951a370f37b648ffd39c",
         "parent_ids": [
@@ -530,7 +530,7 @@
           "candidate:65f9357bb2a263fc6e74e21f"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "34d262f8d98aca431e8b38c2b06beb2b6fcf96a79590ec52e9e76d73882ecef2",
+        "decision_fingerprint": "e5e300aa192f745e6f197f8ee36e7f3e554038f09b139a2d65438866744f2f6b",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:35ee1db3d88dc9d4a04718d1",
         "independent_resolution_verified": false,
@@ -556,12 +556,12 @@
           "identity_occurrence:d8153de63db2513cf2be439d"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "7a22f1712ac9b624697d9b6ae611337baa80d3bc6cce3ba1de3cad8871690cc8",
+        "target_source_record_sha256": "6fb1d5892eedd5e2bceeafff8fa816789d7010e163d50573650c415e37662e6b",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:35ee1db3d88dc9d4a04718d1",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
             "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
             "page_id": "page:01c4951a370f37b648ffd39c",
             "parent_ids": [
@@ -572,7 +572,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj29026.html"
           },
-          "sha256": "7e70f2a771f0987369698a5f343fcc6e8477154a430fb9dd3984462ed86e7fc1"
+          "sha256": "c13d1d53cec1faa155941b21544e9f0e920a7ecdf72254481ead5689faea00ab"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -599,7 +599,7 @@
     "publication": {
       "feature_id": "canonical:05a182e0a5711e77a392a0ca",
       "identity_unit_id": "identity_unit:35ee1db3d88dc9d4a04718d1",
-      "integrity_decision_fingerprint": "34d262f8d98aca431e8b38c2b06beb2b6fcf96a79590ec52e9e76d73882ecef2",
+      "integrity_decision_fingerprint": "e5e300aa192f745e6f197f8ee36e7f3e554038f09b139a2d65438866744f2f6b",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -800,7 +800,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
         "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
         "page_id": "page:6f281c114b45203d0be49328",
         "parent_ids": [
@@ -817,7 +817,7 @@
           "candidate:986f6de1769710c257884525"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "db1f6cb816f87f2ea92377d2e0041e82e6257e64597d7624cda02ca25a43fc98",
+        "decision_fingerprint": "6613dba00566cbe70eb5697ee42a113ef67f6c685dc3fbb40d795381ddca24d4",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:3fb9864aa573d349bb47e47a",
         "independent_resolution_verified": false,
@@ -843,12 +843,12 @@
           "identity_occurrence:4b73680f0788e5e223537e9e"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "0f3c99a28146b607d07d9697d632b59e3f8023c2951a583a1cf81a3a2e1a245b",
+        "target_source_record_sha256": "f646657a343c185f782047abe69ea79be34452fbe44008519d53c3f184c8848b",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:3fb9864aa573d349bb47e47a",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
             "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
             "page_id": "page:6f281c114b45203d0be49328",
             "parent_ids": [
@@ -859,7 +859,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj19433.html"
           },
-          "sha256": "9c5e3b8177ea36148c843fff8a75edf4672d3acefdd2603a5bb24bc44b0d242a"
+          "sha256": "4ce60611656104997f8242efdeb7a669817b159d3f6fff35cb0db6fc0cc0f3a0"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -886,7 +886,7 @@
     "publication": {
       "feature_id": "canonical:7deab0f484fc5c3b63a0433f",
       "identity_unit_id": "identity_unit:3fb9864aa573d349bb47e47a",
-      "integrity_decision_fingerprint": "db1f6cb816f87f2ea92377d2e0041e82e6257e64597d7624cda02ca25a43fc98",
+      "integrity_decision_fingerprint": "6613dba00566cbe70eb5697ee42a113ef67f6c685dc3fbb40d795381ddca24d4",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -1093,7 +1093,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -1110,7 +1110,7 @@
           "candidate:0dce780c05607aabfc9fe98f"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "2a54cca7fcfb54153a21366c9234a8b7d3fec5d6c2b7ea9e0aa75c3dc3a4abe0",
+        "decision_fingerprint": "f33a6f53d95d5514ac24d46e764b6138a1edf0280b48dd31fe9eb1846c17f501",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:48283dae8d2dab3eb1563ad4",
         "independent_resolution_verified": false,
@@ -1174,12 +1174,12 @@
           "identity_occurrence:fba528fcc09ae52e02204021"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "648ae126010b9336d9046d799b3eb1940b5d424931536686c31e738582fd2f89",
+        "target_source_record_sha256": "fb1407642175ea4517d029ef3cc9c9c604f0af381d352c0173b41761ee400bc3",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:48283dae8d2dab3eb1563ad4",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -1190,7 +1190,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "015e3c528e31783b948d166bd48c667570eec167ef492be007f143cf380f28ee"
+          "sha256": "cdba63b042c922ef261af7f44d1643abf690ccae4f0c5507852c1a7a74e7caa5"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -1227,7 +1227,7 @@
     "publication": {
       "feature_id": "canonical:fc68175900527a2b617b80ac",
       "identity_unit_id": "identity_unit:48283dae8d2dab3eb1563ad4",
-      "integrity_decision_fingerprint": "2a54cca7fcfb54153a21366c9234a8b7d3fec5d6c2b7ea9e0aa75c3dc3a4abe0",
+      "integrity_decision_fingerprint": "f33a6f53d95d5514ac24d46e764b6138a1edf0280b48dd31fe9eb1846c17f501",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -1619,7 +1619,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
         "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
         "page_id": "page:6f281c114b45203d0be49328",
         "parent_ids": [
@@ -1636,7 +1636,7 @@
           "candidate:e30f390ffa70226742c4a3c6"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "5d5cbfc6c16319da1e202a29d564b80be555f9b964eed2cc203928b6f04f489b",
+        "decision_fingerprint": "0770e4febaa6d0bba871ce6533300d225b9490be80457387dac119006e38085a",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:4ca328e9ae01e5b8f8c377a9",
         "independent_resolution_verified": false,
@@ -1662,12 +1662,12 @@
           "identity_occurrence:f7b4f4d0502d7a4ffb526ca3"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "a9bda8f8200dce6b5a6b698ba1e283e3b84587460874fdf69fa9c6a98113c171",
+        "target_source_record_sha256": "0b2af252014cd9eb9dbe04163cdd3d300da851abf7d1bc465767216c3f643481",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:4ca328e9ae01e5b8f8c377a9",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
             "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
             "page_id": "page:6f281c114b45203d0be49328",
             "parent_ids": [
@@ -1678,7 +1678,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj19433.html"
           },
-          "sha256": "fa7b011f2576f44ff45e8d77411fc5b035f1f9cb64f4ad42dffb93e37904ae74"
+          "sha256": "bbdef7b72108ee37a418099f4441301632129120c1a05b7589f9d0fd86ea1426"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -1705,7 +1705,7 @@
     "publication": {
       "feature_id": "canonical:a8b679ac22ea308ca60e51c1",
       "identity_unit_id": "identity_unit:4ca328e9ae01e5b8f8c377a9",
-      "integrity_decision_fingerprint": "5d5cbfc6c16319da1e202a29d564b80be555f9b964eed2cc203928b6f04f489b",
+      "integrity_decision_fingerprint": "0770e4febaa6d0bba871ce6533300d225b9490be80457387dac119006e38085a",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -1937,7 +1937,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
         "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
         "page_id": "page:6f281c114b45203d0be49328",
         "parent_ids": [
@@ -1955,7 +1955,7 @@
           "candidate:a9a5a49bf626c6365d0771b4"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "73798e1cd70a3d4920aede112e82878a1295f7c6042154e42300982566ef83fd",
+        "decision_fingerprint": "afc286fcc91b075a27f2572a451cf08b211ef23d671acc101fc498609007da9e",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:579b31f95fe4780ef9a1a8ac",
         "independent_resolution_verified": false,
@@ -1984,12 +1984,12 @@
           "identity_occurrence:ffc882d3678e8e8ee23e74bc"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "24925a0da2f74c8aae05683459ecac3c3bdeaf13cf6e3322c2d75dc1ad5d132c",
+        "target_source_record_sha256": "f306e4a7094e69e00da5b04f13c2b4ef946897b18cdadd66fc20e5bf5943e4da",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:579b31f95fe4780ef9a1a8ac",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
             "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
             "page_id": "page:6f281c114b45203d0be49328",
             "parent_ids": [
@@ -2000,7 +2000,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj19433.html"
           },
-          "sha256": "20398c0dd8f1d8a593123c9774f18c697255570395410155755ee6f1b1ac9a82"
+          "sha256": "fd35f2769d6c8a260cf63222ef5bd6e735e583541a32f9f6bf28b213b915cd0e"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -2027,7 +2027,7 @@
     "publication": {
       "feature_id": "canonical:d34ad7fcc9fa8153cb4371d4",
       "identity_unit_id": "identity_unit:579b31f95fe4780ef9a1a8ac",
-      "integrity_decision_fingerprint": "73798e1cd70a3d4920aede112e82878a1295f7c6042154e42300982566ef83fd",
+      "integrity_decision_fingerprint": "afc286fcc91b075a27f2572a451cf08b211ef23d671acc101fc498609007da9e",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -2260,7 +2260,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -2277,7 +2277,7 @@
           "candidate:d8019080ad2a3376a64a7ed3"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "3525ff2cb60444633c2782e0c05942afd5becb1f8d432019534073c401350fd9",
+        "decision_fingerprint": "3d2417a8858c064c1fc2884e25d58f8c9cbb8a89b9c6a01d32691cb6eef0f0b6",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:5a8f994ce6379006eccc01c0",
         "independent_resolution_verified": false,
@@ -2322,12 +2322,12 @@
           "identity_occurrence:6effb75167bea91129cf78cd"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "5952a83e2f88a3eae3ec35b17a56ceafd0b349bbe13c5599a703992ddcf96d77",
+        "target_source_record_sha256": "65464127d1e4833bd84a14a13606e8451befe561922fbd0562057c95c403804d",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:5a8f994ce6379006eccc01c0",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -2338,7 +2338,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "2e00696cc2bb290603bbc4baaee340e5e4078665bf8d3796c3121761fba165d3"
+          "sha256": "e4dabf4423cc83da24747bd31de8bf4d23b1ec008727eb31e28d2813cbc1b581"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -2375,7 +2375,7 @@
     "publication": {
       "feature_id": "canonical:b84ac906616c17b6d58c5fc6",
       "identity_unit_id": "identity_unit:5a8f994ce6379006eccc01c0",
-      "integrity_decision_fingerprint": "3525ff2cb60444633c2782e0c05942afd5becb1f8d432019534073c401350fd9",
+      "integrity_decision_fingerprint": "3d2417a8858c064c1fc2884e25d58f8c9cbb8a89b9c6a01d32691cb6eef0f0b6",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -2720,7 +2720,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -2737,7 +2737,7 @@
           "candidate:9919e2b1c9e3ee3f77068f62"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "0640a093438150809e635b33740491516cb33b33bda28205955f05e7225476cc",
+        "decision_fingerprint": "4a02d6e3fec8339dac43de238dea2aefb4d95fcc8b84dceadb185d55b0fada8f",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:625eb4bbbc13b43a484d227c",
         "independent_resolution_verified": false,
@@ -2782,12 +2782,12 @@
           "identity_occurrence:f2434a2924e6b685f48469ed"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "9c577fc0c6581868263683b1b5176da637fa0528cbcc5f94488fc25333532c83",
+        "target_source_record_sha256": "97ddf3bf037a8a94eb195c8e708a712999322fe95ae2183f62e303feec80b630",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:625eb4bbbc13b43a484d227c",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -2798,7 +2798,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "742ace17e1db9f2d0c72b97c288dbb4e2365ed28c8a031628d908e1ad034833f"
+          "sha256": "5282b59dcd8cd060ff5c2881c3e2fc743704405f9de3a35aa4e453c72cb19d1b"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -2835,7 +2835,7 @@
     "publication": {
       "feature_id": "canonical:a6a9e1fa8e3d819689d83bfe",
       "identity_unit_id": "identity_unit:625eb4bbbc13b43a484d227c",
-      "integrity_decision_fingerprint": "0640a093438150809e635b33740491516cb33b33bda28205955f05e7225476cc",
+      "integrity_decision_fingerprint": "4a02d6e3fec8339dac43de238dea2aefb4d95fcc8b84dceadb185d55b0fada8f",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -3178,7 +3178,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
         "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
         "page_id": "page:01c4951a370f37b648ffd39c",
         "parent_ids": [
@@ -3195,7 +3195,7 @@
           "candidate:09771153aae27f16971bbb8d"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "5cdd0c365a7c36467e7757d2b289a37d4fbb765a540479c85527ea2b79a7cc57",
+        "decision_fingerprint": "25f52bfa225a74fa41a7775a03c73d98bdfb3996915466bb56fa3fec482a5ce7",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:6363fc1dc62de9f2fb9ed429",
         "independent_resolution_verified": false,
@@ -3222,12 +3222,12 @@
           "identity_occurrence:d43143b2c61c68ce5dbbaf49"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "3ecdfb763a31ab9fe37d33f694f20389477d9344e9c73505fe6389534a8a45d7",
+        "target_source_record_sha256": "3a4618ae3207cb9a971768ec0b6dbb133bad5e7d547a2fee1d1634337593be4c",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:6363fc1dc62de9f2fb9ed429",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
             "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
             "page_id": "page:01c4951a370f37b648ffd39c",
             "parent_ids": [
@@ -3238,7 +3238,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj29026.html"
           },
-          "sha256": "d756a7db1b7791f98419720bf879210203a92540bf60c11b1f3efbadc4ee9c11"
+          "sha256": "a7085519ca38342d4f819118b8e729be9e7ce3ccc0e03caf1b710aa47214bf6d"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -3265,7 +3265,7 @@
     "publication": {
       "feature_id": "canonical:a6dc1f9022114ee283330d7a",
       "identity_unit_id": "identity_unit:6363fc1dc62de9f2fb9ed429",
-      "integrity_decision_fingerprint": "5cdd0c365a7c36467e7757d2b289a37d4fbb765a540479c85527ea2b79a7cc57",
+      "integrity_decision_fingerprint": "25f52bfa225a74fa41a7775a03c73d98bdfb3996915466bb56fa3fec482a5ce7",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -3466,7 +3466,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -3483,7 +3483,7 @@
           "candidate:92e0bc38e1055a1ff48947b8"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "6befe35cf827e003a979c5aded8ec37ea12cc0489b49dc60eae92d09c77a2098",
+        "decision_fingerprint": "deec2f534f796358250b79e9c7c3c159149854d54ace960f1fa2b95d6595af8a",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:66e06a938550e53030767296",
         "independent_resolution_verified": false,
@@ -3547,12 +3547,12 @@
           "identity_occurrence:fd5651ec1b6325e86ad3f8ca"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "724f1c8e290405e2f17c943852620394c1dc91398250e7bb203a467f1d2dd5d7",
+        "target_source_record_sha256": "a942e3207b113f23b27e04d8954ed75feaa991591d65904ef9bd958f51c7f605",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:66e06a938550e53030767296",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -3563,7 +3563,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "3ace6f2c332444022a120146ee8ed2b992e0e500db486f5ba09f0419082459dc"
+          "sha256": "28f0fc7d1ef3255388c8a019c9603aadedccd2070553a0c7f47971258c41b1a8"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -3600,7 +3600,7 @@
     "publication": {
       "feature_id": "canonical:d795288de5a84aea42dc0ae8",
       "identity_unit_id": "identity_unit:66e06a938550e53030767296",
-      "integrity_decision_fingerprint": "6befe35cf827e003a979c5aded8ec37ea12cc0489b49dc60eae92d09c77a2098",
+      "integrity_decision_fingerprint": "deec2f534f796358250b79e9c7c3c159149854d54ace960f1fa2b95d6595af8a",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -3945,7 +3945,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -3962,7 +3962,7 @@
           "candidate:944038f678d2e967aec7b867"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "36c0be311f0850db1ab762e85b568a48990e1545dd33cc19f4c1991cc8c78bec",
+        "decision_fingerprint": "a8995897a3916fa07d84148395b1fb1f1004787fb4d70ad66a2900d40374c772",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:6fcf8776bc0ab24186e47c86",
         "independent_resolution_verified": false,
@@ -4007,12 +4007,12 @@
           "identity_occurrence:af42bbdfff89d67ef37856b7"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "7a65ed8b00ba02435df020ecc4bb8cd2bafd590f2c5bdc89593e2fa53c525458",
+        "target_source_record_sha256": "ad2657cfaf7707d39cc2952fe2e81564c1432eaa0b17b6c88047d7f17dbe069a",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:6fcf8776bc0ab24186e47c86",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -4023,7 +4023,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "1e877c0924f0f153dfc2738fbac8f21cd742a399a48159536dd1309b41e49a0c"
+          "sha256": "84a8205be36891e8c7a927975544c72724c0bbba58561c9de479d82b8df608d1"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -4060,7 +4060,7 @@
     "publication": {
       "feature_id": "canonical:af25827351b27db1cbf1f6ae",
       "identity_unit_id": "identity_unit:6fcf8776bc0ab24186e47c86",
-      "integrity_decision_fingerprint": "36c0be311f0850db1ab762e85b568a48990e1545dd33cc19f4c1991cc8c78bec",
+      "integrity_decision_fingerprint": "a8995897a3916fa07d84148395b1fb1f1004787fb4d70ad66a2900d40374c772",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -4405,7 +4405,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -4422,7 +4422,7 @@
           "candidate:a06d71c48946c4dd52a3538f"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "9112cfc5cc811f062d5cd2afc8bfb28aef536f12accfc258182b4dfcc40305e9",
+        "decision_fingerprint": "e8fc7653110b37dbdcab811100bfe65f6f86be7b34adb93e498cc63487516c06",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:996e6354e176b4749345af00",
         "independent_resolution_verified": false,
@@ -4467,12 +4467,12 @@
           "identity_occurrence:547b7075db778848469215ce"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "1281d7f2c3f88d9ff9509a611e846072ceb254ec2f8277602d7d469dca8100f4",
+        "target_source_record_sha256": "052713d90be437dcff9c51f822d1196ab5d81205e2a2befda7e284dffe6b40d5",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:996e6354e176b4749345af00",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -4483,7 +4483,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "884c6c5d9932ecdbcd57103a763e390f6fce11a10c70df32ea18da290275cad8"
+          "sha256": "64b92d29fb1b2d2844110e913d90ecac44c02309cb6b05a8d31ece4058cde6d9"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -4520,7 +4520,7 @@
     "publication": {
       "feature_id": "canonical:4ebca1e5b065501e23a1eb5b",
       "identity_unit_id": "identity_unit:996e6354e176b4749345af00",
-      "integrity_decision_fingerprint": "9112cfc5cc811f062d5cd2afc8bfb28aef536f12accfc258182b4dfcc40305e9",
+      "integrity_decision_fingerprint": "e8fc7653110b37dbdcab811100bfe65f6f86be7b34adb93e498cc63487516c06",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -4863,7 +4863,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
         "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
         "page_id": "page:01c4951a370f37b648ffd39c",
         "parent_ids": [
@@ -4880,7 +4880,7 @@
           "candidate:f958077aba82d113892d7982"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "968440bc1c9b09480b868d5d31dcce4108fb34b2e4b1c00c2a031df7755237d3",
+        "decision_fingerprint": "3b187415869252909ee1fd87c84532e54421af3fcaae73c1f6a313291b889d9a",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:9a3fcbd9718749a3e15bd13f",
         "independent_resolution_verified": false,
@@ -4906,12 +4906,12 @@
           "identity_occurrence:b38980d0b25962742f4172a1"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "a965487904058111edafe7a9a69ebd6ab1f9658d25ef8694c46d4bf761674728",
+        "target_source_record_sha256": "d5853aad31e85d26b52415462dffc431c41ac0205ac6c4bbdce16342c8884234",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:9a3fcbd9718749a3e15bd13f",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
             "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
             "page_id": "page:01c4951a370f37b648ffd39c",
             "parent_ids": [
@@ -4922,7 +4922,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj29026.html"
           },
-          "sha256": "7db1521c4a1d4ae7f4ac0cdb6c322bf1a2cc4767564cc05f5b4ca819ec96f410"
+          "sha256": "67a32777c076b135db06fed559845092971b8aeac71f941e715d2267f0e5216c"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -4949,7 +4949,7 @@
     "publication": {
       "feature_id": "canonical:04f69a4320d2b2a74c95a3df",
       "identity_unit_id": "identity_unit:9a3fcbd9718749a3e15bd13f",
-      "integrity_decision_fingerprint": "968440bc1c9b09480b868d5d31dcce4108fb34b2e4b1c00c2a031df7755237d3",
+      "integrity_decision_fingerprint": "3b187415869252909ee1fd87c84532e54421af3fcaae73c1f6a313291b889d9a",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -5158,7 +5158,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -5175,7 +5175,7 @@
           "candidate:83a9e7b078ad55a0b364f674"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "4a8e69d3193fa878eb88290836c9d7762f23fdf8e9d1e6d785b681ff5806ec8b",
+        "decision_fingerprint": "70480957cd96b490f01ea64174e010271e8ed298a9000ae4689bdb4df26075b1",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:abc9ada442d2f4f27aa5b828",
         "independent_resolution_verified": false,
@@ -5220,12 +5220,12 @@
           "identity_occurrence:ae5d94a3a9c2543248ea226a"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "d4481c8103f2e6545f6056dce3f274a01ca38222b85b9123018f2dfb7aac2ff4",
+        "target_source_record_sha256": "d16ddbbedf73dfa975ca4d4eff4413d970e56599a2cf57e7bce23946bb09e63a",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:abc9ada442d2f4f27aa5b828",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -5236,7 +5236,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "a7eb6c9d7ec4999b6aded22b008b96f3fd359e2c10fc7bbc9ad2e8aad42f58a3"
+          "sha256": "51e2cba4388ce6956d94c4bea40a6208e3e2f93652be87163e607dd65179340a"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -5273,7 +5273,7 @@
     "publication": {
       "feature_id": "canonical:16860dcceea150db3ed0e736",
       "identity_unit_id": "identity_unit:abc9ada442d2f4f27aa5b828",
-      "integrity_decision_fingerprint": "4a8e69d3193fa878eb88290836c9d7762f23fdf8e9d1e6d785b681ff5806ec8b",
+      "integrity_decision_fingerprint": "70480957cd96b490f01ea64174e010271e8ed298a9000ae4689bdb4df26075b1",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -5618,7 +5618,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -5635,7 +5635,7 @@
           "candidate:4743f40cef6812a6592df738"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "86d81dd58314ea532ec3b42539984692895e0bda3ca7d87924e2db6982fdead1",
+        "decision_fingerprint": "f51a247fc5e5bfe3edfd947369f4cc78b23e161bab8e29c31769495cc5b6793f",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:b5e48cbba81b014157a7577f",
         "independent_resolution_verified": false,
@@ -5699,12 +5699,12 @@
           "identity_occurrence:220d66fefc102eeecb7475e6"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "ffd02cace546dbbb05a93a1d8469e7a7c65bfa1abafa3d408ab90f116379c753",
+        "target_source_record_sha256": "8a2fdd8b92f4e371ec428c3d53343d10dfddf89bd11e377b298d7a3928bb88e5",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:b5e48cbba81b014157a7577f",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -5715,7 +5715,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "f7cc6e23978d7e196559a73db057f8f691ddc5749017ebfc2e815753414740bc"
+          "sha256": "49e1c57ef38eea2338dec279cdb614588e953b31d3034d9f2e256c6c37aa17e4"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -5752,7 +5752,7 @@
     "publication": {
       "feature_id": "canonical:514b4f5464c47078db5e7f60",
       "identity_unit_id": "identity_unit:b5e48cbba81b014157a7577f",
-      "integrity_decision_fingerprint": "86d81dd58314ea532ec3b42539984692895e0bda3ca7d87924e2db6982fdead1",
+      "integrity_decision_fingerprint": "f51a247fc5e5bfe3edfd947369f4cc78b23e161bab8e29c31769495cc5b6793f",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -6095,7 +6095,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
         "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
         "page_id": "page:01c4951a370f37b648ffd39c",
         "parent_ids": [
@@ -6112,7 +6112,7 @@
           "candidate:320280cd0535eae237f511cc"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "48eb83fa97b6ee11a2605b4e0965509e0144767fac019a2a76acf869c9c513ff",
+        "decision_fingerprint": "7af794938259c029bb449b4df5adc3b03b57a7f33a4329650f348d2e03ae8987",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:d7fe5da51ba15409d562195b",
         "independent_resolution_verified": false,
@@ -6138,12 +6138,12 @@
           "identity_occurrence:12c4ead80cc57d53a1e17dd9"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "395a5dd22d3f3dba4077ee15452232052955fe9518af7e20d8f4bbd8f0461013",
+        "target_source_record_sha256": "835e21cddffa2a544d4b06853e5e35e5784d177c077f0b06cbb443c57367918d",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:d7fe5da51ba15409d562195b",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
             "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
             "page_id": "page:01c4951a370f37b648ffd39c",
             "parent_ids": [
@@ -6154,7 +6154,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj29026.html"
           },
-          "sha256": "4eb3cefc3741a0dbb37bce55ae51f91ade53c01604b23cd8e858e2ce5524b670"
+          "sha256": "b69199004e9069b6f8759aeeb77019257d078ec86e20c32948002e77cd8fae96"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -6181,7 +6181,7 @@
     "publication": {
       "feature_id": "canonical:2effd99fb600b25e937ba4fb",
       "identity_unit_id": "identity_unit:d7fe5da51ba15409d562195b",
-      "integrity_decision_fingerprint": "48eb83fa97b6ee11a2605b4e0965509e0144767fac019a2a76acf869c9c513ff",
+      "integrity_decision_fingerprint": "7af794938259c029bb449b4df5adc3b03b57a7f33a4329650f348d2e03ae8987",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -6388,7 +6388,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+        "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
         "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
         "page_id": "page:6f281c114b45203d0be49328",
         "parent_ids": [
@@ -6408,7 +6408,7 @@
           "candidate:f4beacd2a16d4182d55e2a67"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "2334b53c6d4557df118b4dc997aaaa604c3aa34ed39aff529b55c4931fcca709",
+        "decision_fingerprint": "c5313365ccf751c41576dcff5c22c3feef7ca72d3c26118cc535024a5f3e40a5",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:f05f82c8858502f461cff20f",
         "independent_resolution_verified": false,
@@ -6443,12 +6443,12 @@
           "identity_occurrence:ded4720db75b418466b1e00f"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "65f839c9d334d92dc5a6b2e0d1e62898e0c5179695b68ca372da1314e753cf7d",
+        "target_source_record_sha256": "a5cd26ef49f90d57855eb50399219634792a442e270127e4668f91bc3cf363af",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:f05f82c8858502f461cff20f",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_43b34878529048b4bafdf8f984751741/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+            "html_path": "/home/runner/work/FeatureCralwer/FeatureCralwer/script/FeatureKnowledgeBase/.runtime/runs/derby_c8fb2b07d0f843c1ae3881c9fcc5b859/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
             "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
             "page_id": "page:6f281c114b45203d0be49328",
             "parent_ids": [
@@ -6459,7 +6459,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj19433.html"
           },
-          "sha256": "b464777b9c86ff9feb0bb6e72b264d8df2a611768563e32884e8edb1cccc7213"
+          "sha256": "93ac85c50adedec1911eb33f215f7d56495e2be216168f140466de1c84a8a601"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -6488,7 +6488,7 @@
     "publication": {
       "feature_id": "canonical:d7b0bd17166d7abbca0601f8",
       "identity_unit_id": "identity_unit:f05f82c8858502f461cff20f",
-      "integrity_decision_fingerprint": "2334b53c6d4557df118b4dc997aaaa604c3aa34ed39aff529b55c4931fcca709",
+      "integrity_decision_fingerprint": "c5313365ccf751c41576dcff5c22c3feef7ca72d3c26118cc535024a5f3e40a5",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
